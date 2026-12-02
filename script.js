@@ -5,6 +5,7 @@ const category = document.querySelector("#category");
 const amountInput = document.querySelector("#amountInput");
 
 const addBtn = document.querySelector(".addBtn");
+const errorMessage = document.querySelector(".errorMessage");
 
 const expenseList = document.querySelector(".list");
 const totalAmount = document.querySelector(".totalAmount");
@@ -39,7 +40,8 @@ addBtn.addEventListener("click", (e) => {
     categoryValue === "" ||
     amountInputValue === ""
   ) {
-    console.log("Please add valid expense");
+    errorMessage.innerText = "Please fill in all required fields.";
+
     return;
   }
   const expenseObject = {
@@ -47,6 +49,7 @@ addBtn.addEventListener("click", (e) => {
     category: categoryValue,
     amount: Number(amountInputValue),
   };
+  errorMessage.innerText = "";
 
   userInput.value = "";
   category.value = "";

@@ -23,13 +23,19 @@
         <label for="category">Category</label>
         <select name="category" id="category">
           <option value="" disabled selected>Choose a category</option>
-          <option value="Clothes">Clothes</option>
           <option value="Groceries">Groceries</option>
-          <option value="Outing">Outing</option>
+          <option value="Clothes">Clothes</option>
+          <option value="EatingOut">Eating Out</option>
+          <option value="Transport">Transport</option>
+          <option value="Bills">Bills</option>
+          <option value="Entertainment">Entertainment</option>
+          <option value="Subscriptions">Subscriptions</option>
+          <option value="Other">Other</option>
         </select>
         <label for="amount">Amount (£)</label>
         <input type="number" placeholder="e.g 25.00" id="amountInput" />
         <button type="submit" class="addBtn">Add</button>
+        <p class="errorMessage"></p>
       </form>
       <ul class="list">
         <!-- <li class="expense-item">
